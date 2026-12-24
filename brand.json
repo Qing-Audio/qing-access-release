@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "edition": "hobbist",
+  "requiresAuth": false,
+  "name": "Qing Access",
+  "shortName": "Qing",
+  "vendor": "Qing Audio",
+  "description": "Install and keep Qing Audio apps and plug-ins up to date.",
+  "colors": {
+    "primary": "#0A84FF",
+    "accent": "#FF9F0A",
+    "background": "#FFFFFF",
+    "surface": "#F5F5F7",
+    "text": "#1D1D1F",
+    "textOnPrimary": "#FFFFFF"
+  },
+  "assets": {
+    "logo": "https://raw.githubusercontent.com/Qing-Audio/qing-access-release/main/assets/logo.svg",
+    "logoDark": "https://raw.githubusercontent.com/Qing-Audio/qing-access-release/main/assets/logo.svg",
+    "icon": "https://raw.githubusercontent.com/Qing-Audio/qing-access-release/main/assets/icon.png",
+    "iconDark": "https://raw.githubusercontent.com/Qing-Audio/qing-access-release/main/assets/icon.png"
+  },
+  "endpoints": {
+    "account": "",
+    "index": "https://raw.githubusercontent.com/Qing-Audio/qing-releases/main/index.json",
+    "storage": "",
+    "bucket": "",
+    "region": ""
+  },
+  "support": {
+    "url": "https://github.com/Qing-Audio",
+    "email": ""
+  }
+}
